@@ -244,3 +244,5 @@ needed.
 * Sterile tiles don't need to cover the whole floor. Only the average
 Cleanliness matters.
 * Damaged walls appear to be fixed automatically.
+* When moving shelves in a room that has a stockpile zone in it, be sure to
+reallocate the freed-up spaces after the rearrangement.
