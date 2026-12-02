@@ -246,3 +246,6 @@ Cleanliness matters.
 * Damaged walls appear to be fixed automatically.
 * When moving shelves in a room that has a stockpile zone in it, be sure to
 reallocate the freed-up spaces after the rearrangement.
+* For caravan ingress and egress with a perimeter wall, I am going to use an
+"airlock" with sturdy (but slow) granite doors and possibly populate it with
+automatic turrets.
