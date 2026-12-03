@@ -243,6 +243,8 @@ way for haygrass. There were a lot of cells. `<Shift>` + LMB drag was what I
 needed.
 * Sterile tiles don't need to cover the whole floor. Only the average
 Cleanliness matters.
+* Pawns will not clean unless you explicitly mark out areas where are they are
+to do so.
 * Damaged walls appear to be fixed automatically.
 * When moving shelves in a room that has a stockpile zone in it, be sure to
 reallocate the freed-up spaces after the rearrangement.
