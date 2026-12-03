@@ -258,3 +258,5 @@ control from now on.
 * When tearing up old power generators, be sure that grid connectivity is
 preserved.
 * Televisions need chairs and/or beds in their area of effect to work.
+* You must build at least one multi-analyzer near a hi-tech research bench for
+higher research to take place at all.
