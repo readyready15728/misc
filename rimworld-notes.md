@@ -249,3 +249,10 @@ reallocate the freed-up spaces after the rearrangement.
 * For caravan ingress and egress with a perimeter wall, I am going to use an
 "airlock" with sturdy (but slow) granite doors and possibly populate it with
 automatic turrets.
+* If you have to thin your herd, consider **not doing it all at once**. It's a
+lot faster to slaughter animals than to butcher them and put away the goods.
+* I think I'm going to use a small, dedicated kitchen building with climate
+control from now on.
+* When tearing up old power generators, be sure that grid connectivity is
+preserved.
+* Televisions need chairs and/or beds in their area of effect to work.
