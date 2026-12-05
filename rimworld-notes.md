@@ -264,4 +264,5 @@ higher research to take place at all.
 * When sending a caravan to trade and/or fulfill a request, be sure you have
 enough pack animals for the return journey.
 * I made a clothing policy called "Decent" that only permits normal to
-legendary quality and 51% hit points or higher.
+legendary quality and 51% hit points or higher, then made it the default
+policy for all colonists.
