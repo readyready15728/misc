@@ -268,3 +268,5 @@ legendary quality and 51% hit points or higher, then made it the default
 policy for all colonists.
 * Steel slag chunks need to be smelted to yield steel.
 * Build tool cabinets to speed production at workstations.
+* Animals can't be roped into their pen if the gate is stuck open due to the
+presence of an object.
