@@ -267,3 +267,4 @@ enough pack animals for the return journey.
 legendary quality and 51% hit points or higher, then made it the default
 policy for all colonists.
 * Steel slag chunks need to be smelted to yield steel.
+* Build tool cabinets to speed production at workstations.
