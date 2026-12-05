@@ -260,3 +260,6 @@ preserved.
 * Televisions need chairs and/or beds in their area of effect to work.
 * You must build at least one multi-analyzer near a hi-tech research bench for
 higher research to take place at all.
+* Colonists will not go out of their way to find a table to eat at.
+* When sending a caravan to trade and/or fulfill a request, be sure you have
+enough pack animals for the return journey.
