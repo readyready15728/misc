@@ -263,3 +263,5 @@ higher research to take place at all.
 * Colonists will not go out of their way to find a table to eat at.
 * When sending a caravan to trade and/or fulfill a request, be sure you have
 enough pack animals for the return journey.
+* I made a clothing policy called "Decent" that only permits normal to
+legendary quality and 51% hit points or higher.
