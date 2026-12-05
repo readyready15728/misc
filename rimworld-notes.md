@@ -270,3 +270,5 @@ policy for all colonists.
 * Build tool cabinets to speed production at workstations.
 * Animals can't be roped into their pen if the gate is stuck open due to the
 presence of an object.
+* It was necessary to use the "No drugs" policy to help get through a
+difficult withdrawal.
