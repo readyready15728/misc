@@ -271,4 +271,5 @@ policy for all colonists.
 * Animals can't be roped into their pen if the gate is stuck open due to the
 presence of an object.
 * It was necessary to use the "No drugs" policy to help get through a
-difficult withdrawal.
+difficult withdrawal. (Actually, "No drugs" isn't really "No drugs" and has to
+be edited to be true.)
