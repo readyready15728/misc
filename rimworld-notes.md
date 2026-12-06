@@ -273,3 +273,5 @@ presence of an object.
 * It was necessary to use the "No drugs" policy to help get through a
 difficult withdrawal. (Actually, "No drugs" isn't really "No drugs" and has to
 be edited to be true.)
+* Keeping an 11x11 refrigerated room below freezing temperature may require as
+many as four coolers.
