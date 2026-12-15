@@ -275,3 +275,5 @@ difficult withdrawal. (Actually, "No drugs" isn't really "No drugs" and has to
 be edited to be true.)
 * Keeping an 11x11 refrigerated room below freezing temperature may require as
 many as four coolers.
+* Wooden walls can be built on marshy soil, which is useful until you get the
+moisture pump technology.
