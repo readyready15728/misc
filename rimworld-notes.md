@@ -194,7 +194,7 @@ close to where it is prepared. Even **AT** the stove if you're going to use
 the drop on the floor technique.
 * Use a colonist with high Social to interact with traders.
 * Undraft everyone after combat.
-* Batteries are a good first research item.
+* Batteries are a good first research item. (Sure? Maybe?)
 * Chairs make workstations more efficient.
 * Meditation time can be set in Schedule, and psyfocus for psykers can be set
 individually.
@@ -260,6 +260,9 @@ preserved.
 * Televisions need chairs and/or beds in their area of effect to work.
 * You must build at least one multi-analyzer near a hi-tech research bench for
 higher research to take place at all.
+* Someone on Reddit said, re: research efficiency: "Separate, dedicated room,
+sterile tiles, high tech bench, ac/heater, comfy chair, maybe some art and
+multi-analyzer is all the vanilla research speed boosting options."
 * Colonists will not go out of their way to find a table to eat at.
 * When sending a caravan to trade and/or fulfill a request, be sure you have
 enough pack animals for the return journey.
