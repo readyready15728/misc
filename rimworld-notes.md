@@ -277,3 +277,5 @@ be edited to be true.)
 many as four coolers.
 * Wooden walls can be built on marshy soil, which is useful until you get the
 moisture pump technology.
+* Be sure to turn on human meat in cooking bills if that's what you want to
+use.
