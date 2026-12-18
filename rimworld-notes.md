@@ -285,3 +285,5 @@ moisture pump technology.
 * Be sure to turn on human meat in cooking bills if that's what you want to
 use.
 * Don't forget that crafting stations need climate control too.
+* The Vanilla Brewing Expanded mod doesn't alter the default "Social drugs"
+  policy.
