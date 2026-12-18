@@ -87,6 +87,8 @@ degree higher to ensure consistent below-freezing temperatures and reduced
 load on the power grid.
 * Running conduits through walls is ideal as colonists find them ugly.
 * Rotting corpses can be barred from stockpiles.
+* When creating stockpiles that will contain apparel of any kind, **do not**
+allow tainted clothes.
 * "Do until you have X" with three times the number of colonists works OK for
 cooking bills.
 * Fuck it, I'm putting my stove in the freezer area.
